@@ -33,7 +33,7 @@ Image processing and lane detection in Python/OpenCV; driving decisions and a Py
   <a href="https://github.com/ilaydaisa/IlaydaTechBlog"><img src="assets/cards/ilaydatechblog.svg" alt="IlaydaTechBlog — personal tech blog" width="49%"></a>
 </p>
 
-## Stack
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
