@@ -10,20 +10,6 @@
 
 Final-year computer engineering student at Zonguldak Bülent Ecevit University. I work mostly in Python across software, cybersecurity and AI — building real-world projects and learning by solving concrete technical problems.
 
-## Tech Stack
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=4c9aff)
-![C / C++](https://img.shields.io/badge/C%20%2F%20C++-0d1117?style=flat-square&logo=cplusplus&logoColor=4c9aff)
-![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=postgresql&logoColor=4c9aff)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=4c9aff)
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=4c9aff)
-![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=4c9aff)
-![PyQt5](https://img.shields.io/badge/PyQt5-0d1117?style=flat-square&logo=qt&logoColor=4c9aff)
-![Foundry Local](https://img.shields.io/badge/Foundry_Local-0d1117?style=flat-square&logo=microsoft&logoColor=4c9aff)
-![RAG](https://img.shields.io/badge/RAG-0d1117?style=flat-square&logoColor=4c9aff)
-![SOC / Blue Team](https://img.shields.io/badge/SOC_%2F_Blue_Team-0d1117?style=flat-square&logoColor=4c9aff)
-![CTI](https://img.shields.io/badge/CTI-0d1117?style=flat-square&logoColor=4c9aff)
-
 ## Experience
 
 **Cybersecurity Intern** — CITC · *Aug – Sep 2026*<br>
@@ -37,6 +23,20 @@ Linux administration, centralized OS deployment with FOG, user and identity mana
 
 **Autonomous Vehicle Team Member** — ISA RoboTeam · TEKNOFEST Robotaksi · *Nov 2024 – Oct 2025*<br>
 Image processing and lane detection in Python/OpenCV; driving decisions and a PyQt5 monitoring UI.
+
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=4c9aff)
+![C / C++](https://img.shields.io/badge/C%20%2F%20C++-0d1117?style=flat-square&logo=cplusplus&logoColor=4c9aff)
+![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=postgresql&logoColor=4c9aff)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=4c9aff)
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=4c9aff)
+![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=4c9aff)
+![PyQt5](https://img.shields.io/badge/PyQt5-0d1117?style=flat-square&logo=qt&logoColor=4c9aff)
+![Foundry Local](https://img.shields.io/badge/Foundry_Local-0d1117?style=flat-square&logo=microsoft&logoColor=4c9aff)
+![RAG](https://img.shields.io/badge/RAG-0d1117?style=flat-square&logoColor=4c9aff)
+![SOC / Blue Team](https://img.shields.io/badge/SOC_%2F_Blue_Team-0d1117?style=flat-square&logoColor=4c9aff)
+![CTI](https://img.shields.io/badge/CTI-0d1117?style=flat-square&logoColor=4c9aff)
 
 ## Projects
 
