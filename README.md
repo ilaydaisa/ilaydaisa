@@ -36,20 +36,20 @@ Image processing and lane detection in Python/OpenCV; driving decisions and a Py
 ## Stack
 
 <p>
-  <img src="https://cdn.simpleicons.org/python/3776AB" height="18" align="top">&nbsp;Python &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="18" align="top">&nbsp;C &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cplusplus/649AD2" height="18" align="top">&nbsp;C++ &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="18" align="top">&nbsp;SQL &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/linux/E6E6E6" height="18" align="top">&nbsp;Linux &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="18" align="top">&nbsp;Docker &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/F05032" height="18" align="top">&nbsp;Git &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/opencv/5C3EE8" height="18" align="top">&nbsp;OpenCV &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/qt/41CD52" height="18" align="top">&nbsp;PyQt5 &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/elasticsearch/00BFB3" height="18" align="top">&nbsp;Elasticsearch &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/microsoftazure/3b9eff" height="18" align="top">&nbsp;Foundry Local
-  <br><br>
-  <sub><b>Security &amp; AI</b></sub> &nbsp; RAG &nbsp;·&nbsp; SOC / Blue Team &nbsp;·&nbsp; MITRE ATT&CK &nbsp;·&nbsp; CTI
+  <img src="https://cdn.simpleicons.org/python/3776AB" height="20" alt="Python"> Python &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="20" alt="C"> C &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/649AD2" height="20" alt="C++"> C++ &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="20" alt="SQL"> SQL &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/linux/E6E6E6" height="20" alt="Linux"> Linux &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/2496ED" height="20" alt="Docker"> Docker &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" height="20" alt="Git"> Git &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/opencv/5C3EE8" height="20" alt="OpenCV"> OpenCV &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qt/41CD52" height="20" alt="PyQt5"> PyQt5 &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/elasticsearch/00BFB3" height="20" alt="Elasticsearch"> Elasticsearch &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/microsoftazure/3b9eff" height="20" alt="Foundry Local"> Foundry Local
 </p>
+
+**Security & AI** — RAG · SOC / Blue Team · MITRE ATT&CK · CTI
 
 ## Certifications
 
