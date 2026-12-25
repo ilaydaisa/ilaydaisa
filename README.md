@@ -36,16 +36,19 @@ Image processing and lane detection in Python/OpenCV; driving decisions and a Py
 ## Stack
 
 <p>
-  <img src="https://cdn.simpleicons.org/python/3776AB" height="40" alt="Python">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="40" alt="C">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cplusplus/00599C" height="40" alt="C++">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="40" alt="SQL">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/linux/E6E6E6" height="40" alt="Linux">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="Docker">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/F05032" height="40" alt="Git">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/opencv/5C3EE8" height="40" alt="OpenCV">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/qt/41CD52" height="40" alt="PyQt5">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/elasticsearch/00BFB3" height="40" alt="Elasticsearch">
+  <img src="https://cdn.simpleicons.org/python/3776AB" height="18" align="top">&nbsp;Python &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="18" align="top">&nbsp;C &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/649AD2" height="18" align="top">&nbsp;C++ &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="18" align="top">&nbsp;SQL &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/linux/E6E6E6" height="18" align="top">&nbsp;Linux &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/2496ED" height="18" align="top">&nbsp;Docker &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" height="18" align="top">&nbsp;Git &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/opencv/5C3EE8" height="18" align="top">&nbsp;OpenCV &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qt/41CD52" height="18" align="top">&nbsp;PyQt5 &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/elasticsearch/00BFB3" height="18" align="top">&nbsp;Elasticsearch &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/microsoftazure/3b9eff" height="18" align="top">&nbsp;Foundry Local
+  <br><br>
+  <sub><b>Security &amp; AI</b></sub> &nbsp; RAG &nbsp;·&nbsp; SOC / Blue Team &nbsp;·&nbsp; MITRE ATT&CK &nbsp;·&nbsp; CTI
 </p>
 
 ## Certifications
