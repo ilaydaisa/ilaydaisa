@@ -32,7 +32,7 @@ The other half of my work is security. As a cybersecurity intern I worked on SOC
 | **AI Engineering Intern**, AI Innovators Summer Internship | Microsoft | May – Sep 2026 |
 | **Cybersecurity Intern** | CITC | Aug – Sep 2026 |
 | **System Intern** | KEYDATA | Jul – Aug 2026 |
-| **Student**, penetration testing &amp; CTI | Siber Vatan | Dec 2025 – Jun 2026 |
+| **Student**, applied cybersecurity &amp; CTF | Siber Vatan | Dec 2025 – Jun 2026 |
 
 **Microsoft.** Built and validated a Python-based local RAG assistant with the Foundry Local SDK. Set up an on-device inference environment with NPU/GPU acceleration through Windows ML, and tested model download, in-memory loading and streaming responses through an OpenAI-compatible client — so data and models stay on the machine.
 
@@ -40,7 +40,7 @@ The other half of my work is security. As a cybersecurity intern I worked on SOC
 
 **KEYDATA.** Linux system administration and server configuration. Centrally managed client systems and OS deployment with FOG, handled users, authentication and authorization with FreeIPA, and worked through real system and configuration problems in a domain environment.
 
-**Siber Vatan.** Passed the CTF exam and earned a place in the program's in-person training, deepening both theory and applied skills across penetration testing and cyber threat intelligence.
+**Siber Vatan.** Passed the CTF exam and earned a place in the program's in-person training, deepening both theory and hands-on skills across cybersecurity.
 
 <br>
 
