@@ -7,11 +7,7 @@
   <a href="mailto:isailayda8873@gmail.com"><img src="https://img.shields.io/badge/isailayda8873@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=4c9aff" alt="isailayda8873@gmail.com"></a>
 </p>
 
-## About Me
-
-I'm a final-year Computer Engineering student at Zonguldak Bülent Ecevit University who likes building real, working software. I work mostly in Python and move comfortably across software development, data analytics, cybersecurity, AI and Linux system administration — and I care about writing clean, maintainable code and understanding systems end to end.
-
-My internships have covered three sides of the field: AI engineering at **Microsoft** (local RAG assistants on Foundry Local with on-device inference), SOC & Blue Team security at **CITC** (log analysis, malware analysis, CTI and MITRE ATT&CK), and Linux systems at **KEYDATA** (centralized OS deployment with FOG and FreeIPA identity management). Alongside these I built the perception software for a **TEKNOFEST** autonomous vehicle and keep sharpening my security skills through CTFs. I'm driven by continuous learning and by turning concrete problems into dependable solutions.
+I'm a final-year Computer Engineering student at Zonguldak Bülent Ecevit University, interested in software development, data analytics and cybersecurity — an open-minded and responsible engineer-to-be. I value sharpening my analytical thinking, problem-solving and teamwork skills, and I aim to apply my technical knowledge across projects in different fields, continuously improving myself to add value wherever I work.
 
 ## Experience
 
@@ -37,23 +33,20 @@ Image processing and lane detection in Python/OpenCV; driving decisions and a Py
   <a href="https://github.com/ilaydaisa/IlaydaTechBlog"><img src="assets/cards/ilaydatechblog.svg" alt="IlaydaTechBlog — personal tech blog" width="49%"></a>
 </p>
 
-## Tech Stack
+## Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![Foundry Local](https://img.shields.io/badge/Foundry_Local-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6E56CF?style=flat-square)
-![SOC / Blue Team](https://img.shields.io/badge/SOC_%2F_Blue_Team-1f6feb?style=flat-square)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-BE2A2A?style=flat-square)
-![CTI](https://img.shields.io/badge/CTI-1f6feb?style=flat-square)
+<p>
+  <img src="https://cdn.simpleicons.org/python/3776AB" height="40" alt="Python">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="40" alt="C">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/00599C" height="40" alt="C++">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="40" alt="SQL">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/linux/E6E6E6" height="40" alt="Linux">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="Docker">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" height="40" alt="Git">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/opencv/5C3EE8" height="40" alt="OpenCV">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qt/41CD52" height="40" alt="PyQt5">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/elasticsearch/00BFB3" height="40" alt="Elasticsearch">
+</p>
 
 ## Certifications
 
