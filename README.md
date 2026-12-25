@@ -35,20 +35,21 @@ Image processing and lane detection in Python/OpenCV; driving decisions and a Py
 
 ## Tech Stack
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=4c9aff)
-![C / C++](https://img.shields.io/badge/C%20%2F%20C++-0d1117?style=flat-square&logo=cplusplus&logoColor=4c9aff)
-![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=postgresql&logoColor=4c9aff)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=4c9aff)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=4c9aff)
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=4c9aff)
-![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=4c9aff)
-![PyQt5](https://img.shields.io/badge/PyQt5-0d1117?style=flat-square&logo=qt&logoColor=4c9aff)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-0d1117?style=flat-square&logo=elasticsearch&logoColor=4c9aff)
-![Foundry Local](https://img.shields.io/badge/Foundry_Local-0d1117?style=flat-square&logo=microsoft&logoColor=4c9aff)
-![RAG](https://img.shields.io/badge/RAG-0d1117?style=flat-square&logoColor=4c9aff)
-![SOC / Blue Team](https://img.shields.io/badge/SOC_%2F_Blue_Team-0d1117?style=flat-square&logoColor=4c9aff)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-0d1117?style=flat-square&logoColor=4c9aff)
-![CTI](https://img.shields.io/badge/CTI-0d1117?style=flat-square&logoColor=4c9aff)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Foundry Local](https://img.shields.io/badge/Foundry_Local-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-6E56CF?style=flat-square)
+![SOC / Blue Team](https://img.shields.io/badge/SOC_%2F_Blue_Team-1f6feb?style=flat-square)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-BE2A2A?style=flat-square)
+![CTI](https://img.shields.io/badge/CTI-1f6feb?style=flat-square)
 
 ## Certifications
 
