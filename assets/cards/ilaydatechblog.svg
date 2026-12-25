@@ -1,13 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 200" width="590" height="200" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
-  <rect x="1" y="1" width="588" height="198" rx="12" fill="#0a1220" stroke="#1d2c42"/>
-  <rect x="1" y="1" width="5" height="198" rx="3" fill="#1f6feb"/>
-  <text x="28" y="40" fill="#4c9aff" font-size="12" font-weight="700" letter-spacing="1.2">PERSONAL TECH BLOG</text>
-  <text x="28" y="70" fill="#e8eef6" font-size="22" font-weight="700">IlaydaTechBlog</text>
-  <text x="28" y="100" fill="#90a2b9" font-size="14">Notes on what I build and learn across</text>
-  <text x="28" y="120" fill="#90a2b9" font-size="14">software and security.</text>
-  <g font-size="12.5" font-weight="600">
-    <rect x="28" y="150" width="58" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="57" y="166" fill="#c9d6e3" text-anchor="middle">HTML</text>
-    <rect x="94" y="150" width="52" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="120" y="166" fill="#c9d6e3" text-anchor="middle">CSS</text>
-    <rect x="154" y="150" width="92" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="200" y="166" fill="#c9d6e3" text-anchor="middle">JavaScript</text>
+  <defs><clipPath id="bl"><rect x="0" y="0" width="590" height="200" rx="12"/></clipPath></defs>
+  <g clip-path="url(#bl)">
+    <rect x="0" y="0" width="590" height="200" fill="#0a1220"/>
+    <rect x="0" y="0" width="5" height="200" fill="#1f6feb"/>
+    <text x="28" y="40" fill="#4c9aff" font-size="12" font-weight="700" letter-spacing="1.2">PERSONAL TECH BLOG</text>
+    <text x="28" y="70" fill="#e8eef6" font-size="22" font-weight="700">IlaydaTechBlog</text>
+    <text x="28" y="100" fill="#90a2b9" font-size="14">Notes on what I build and learn across</text>
+    <text x="28" y="120" fill="#90a2b9" font-size="14">software and security.</text>
+    <g font-size="12.5" font-weight="600">
+      <rect x="28" y="150" width="58" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="57" y="166" fill="#c9d6e3" text-anchor="middle">HTML</text>
+      <rect x="94" y="150" width="52" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="120" y="166" fill="#c9d6e3" text-anchor="middle">CSS</text>
+      <rect x="154" y="150" width="92" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="200" y="166" fill="#c9d6e3" text-anchor="middle">JavaScript</text>
+    </g>
+
+    <!-- editor window: lines being typed + blinking cursor -->
+    <g transform="translate(424,52)">
+      <rect x="0" y="0" width="140" height="96" rx="9" fill="#0e2033" stroke="#2a456b"/>
+      <circle cx="16" cy="16" r="3.5" fill="#f05032"/>
+      <circle cx="30" cy="16" r="3.5" fill="#fcc624"/>
+      <circle cx="44" cy="16" r="3.5" fill="#41cd52"/>
+      <line x1="0" y1="30" x2="140" y2="30" stroke="#1a3350" stroke-width="1"/>
+      <!-- typing lines (loop) -->
+      <rect x="16" y="44" height="6" rx="3" fill="#3f7fd0" width="0"><animate attributeName="width" values="0;96;96;0" keyTimes="0;0.3;0.9;1" dur="4.5s" repeatCount="indefinite"/></rect>
+      <rect x="16" y="60" height="6" rx="3" fill="#2f567d" width="0"><animate attributeName="width" values="0;0;108;108;0" keyTimes="0;0.25;0.55;0.9;1" dur="4.5s" repeatCount="indefinite"/></rect>
+      <rect x="16" y="76" height="6" rx="3" fill="#2f567d" width="0"><animate attributeName="width" values="0;0;0;72;72;0" keyTimes="0;0.25;0.5;0.75;0.9;1" dur="4.5s" repeatCount="indefinite"/></rect>
+      <!-- cursor -->
+      <rect x="92" y="74" width="7" height="10" fill="#4c9aff">
+        <animate attributeName="opacity" values="1;0;1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
   </g>
 </svg>

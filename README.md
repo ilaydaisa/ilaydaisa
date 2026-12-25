@@ -3,11 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ilayda-isa-10a221286"><img src="https://img.shields.io/badge/LinkedIn-1f6feb?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:isailayda8873@gmail.com"><img src="https://img.shields.io/badge/isailayda8873@gmail.com-1f6feb?style=flat-square&logo=gmail&logoColor=white" alt="isailayda8873@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/ilayda-isa-10a221286"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=4c9aff" alt="LinkedIn"></a>
+  <a href="mailto:isailayda8873@gmail.com"><img src="https://img.shields.io/badge/isailayda8873@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=4c9aff" alt="isailayda8873@gmail.com"></a>
 </p>
 
-Final-year computer engineering student at Zonguldak Bülent Ecevit University. I work mostly in Python across software, cybersecurity and AI — building real-world projects and learning by solving concrete technical problems.
+## About Me
+
+I'm a final-year Computer Engineering student at Zonguldak Bülent Ecevit University who likes building real, working software. I work mostly in Python and move comfortably across software development, data analytics, cybersecurity, AI and Linux system administration — and I care about writing clean, maintainable code and understanding systems end to end.
+
+My internships have covered three sides of the field: AI engineering at **Microsoft** (local RAG assistants on Foundry Local with on-device inference), SOC & Blue Team security at **CITC** (log analysis, malware analysis, CTI and MITRE ATT&CK), and Linux systems at **KEYDATA** (centralized OS deployment with FOG and FreeIPA identity management). Alongside these I built the perception software for a **TEKNOFEST** autonomous vehicle and keep sharpening my security skills through CTFs. I'm driven by continuous learning and by turning concrete problems into dependable solutions.
 
 ## Experience
 

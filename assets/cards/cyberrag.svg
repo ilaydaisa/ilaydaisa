@@ -1,13 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
-  <rect x="1" y="1" width="1198" height="178" rx="12" fill="#0a1220" stroke="#1d2c42"/>
-  <rect x="1" y="1" width="5" height="178" rx="3" fill="#4c9aff"/>
-  <text x="32" y="40" fill="#4c9aff" font-size="12" font-weight="700" letter-spacing="1.3">LOCAL RAG · CYBERSECURITY ASSISTANT</text>
-  <text x="32" y="72" fill="#e8eef6" font-size="26" font-weight="700">CyberRAG</text>
-  <text x="32" y="104" fill="#90a2b9" font-size="15">A local, RAG-based cybersecurity knowledge assistant. Models run fully on-device via Microsoft</text>
-  <text x="32" y="126" fill="#90a2b9" font-size="15">Foundry Local, so security data never leaves the machine.</text>
-  <g font-size="12.5" font-weight="600">
-    <rect x="32" y="144" width="72" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="68" y="160" fill="#c9d6e3" text-anchor="middle">Python</text>
-    <rect x="112" y="144" width="50" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="137" y="160" fill="#c9d6e3" text-anchor="middle">RAG</text>
-    <rect x="170" y="144" width="112" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="226" y="160" fill="#c9d6e3" text-anchor="middle">Foundry Local</text>
+  <defs>
+    <clipPath id="cc"><rect x="0" y="0" width="1200" height="180" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#cc)">
+    <rect x="0" y="0" width="1200" height="180" fill="#0a1220"/>
+    <rect x="0" y="0" width="5" height="180" fill="#4c9aff"/>
+    <text x="32" y="40" fill="#4c9aff" font-size="12" font-weight="700" letter-spacing="1.3">LOCAL RAG · CYBERSECURITY ASSISTANT</text>
+    <text x="32" y="72" fill="#e8eef6" font-size="26" font-weight="700">CyberRAG</text>
+    <text x="32" y="104" fill="#90a2b9" font-size="15">A local, RAG-based cybersecurity knowledge assistant. Models run fully on-device via Microsoft</text>
+    <text x="32" y="126" fill="#90a2b9" font-size="15">Foundry Local, so security data never leaves the machine.</text>
+    <g font-size="12.5" font-weight="600">
+      <rect x="32" y="144" width="72" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="68" y="160" fill="#c9d6e3" text-anchor="middle">Python</text>
+      <rect x="112" y="144" width="50" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="137" y="160" fill="#c9d6e3" text-anchor="middle">RAG</text>
+      <rect x="170" y="144" width="112" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="226" y="160" fill="#c9d6e3" text-anchor="middle">Foundry Local</text>
+    </g>
+
+    <!-- retrieval motif: documents flowing into a model core -->
+    <g transform="translate(1000,90)">
+      <!-- connecting lines -->
+      <line x1="-120" y1="-44" x2="90" y2="0" stroke="#17304d" stroke-width="1"/>
+      <line x1="-120" y1="0"   x2="90" y2="0" stroke="#17304d" stroke-width="1"/>
+      <line x1="-120" y1="44"  x2="90" y2="0" stroke="#17304d" stroke-width="1"/>
+      <!-- source docs -->
+      <rect x="-140" y="-56" width="26" height="24" rx="4" fill="#102236" stroke="#2a456b"/>
+      <rect x="-140" y="-12" width="26" height="24" rx="4" fill="#102236" stroke="#2a456b"/>
+      <rect x="-140" y="32"  width="26" height="24" rx="4" fill="#102236" stroke="#2a456b"/>
+      <!-- pulses traveling to core -->
+      <circle r="3.5" fill="#4c9aff"><animate attributeName="cx" values="-120;90" dur="1.8s" begin="0s" repeatCount="indefinite"/><animate attributeName="cy" values="-44;0" dur="1.8s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="1.8s" begin="0s" repeatCount="indefinite"/></circle>
+      <circle r="3.5" fill="#4c9aff"><animate attributeName="cx" values="-120;90" dur="1.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="cy" values="0;0" dur="1.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="1.8s" begin="0.6s" repeatCount="indefinite"/></circle>
+      <circle r="3.5" fill="#4c9aff"><animate attributeName="cx" values="-120;90" dur="1.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="cy" values="44;0" dur="1.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="1.8s" begin="1.2s" repeatCount="indefinite"/></circle>
+      <!-- model core -->
+      <circle cx="90" cy="0" r="20" fill="#0e2033" stroke="#4c9aff" stroke-width="1.5"/>
+      <circle cx="90" cy="0" r="20" fill="none" stroke="#4c9aff" stroke-width="1.5" opacity="0.6">
+        <animate attributeName="r" values="20;30;20" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.6;0;0.6" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="90" cy="0" r="6" fill="#4c9aff"/>
+    </g>
   </g>
 </svg>
