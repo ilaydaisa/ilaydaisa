@@ -35,21 +35,21 @@ Image processing and lane detection in Python/OpenCV; driving decisions and a Py
 
 ## Stack
 
-<p>
-  <img src="https://cdn.simpleicons.org/python/3776AB" height="20" alt="Python"> Python &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="20" alt="C"> C &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cplusplus/649AD2" height="20" alt="C++"> C++ &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="20" alt="SQL"> SQL &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/linux/E6E6E6" height="20" alt="Linux"> Linux &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="20" alt="Docker"> Docker &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/F05032" height="20" alt="Git"> Git &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/opencv/5C3EE8" height="20" alt="OpenCV"> OpenCV &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/qt/41CD52" height="20" alt="PyQt5"> PyQt5 &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/elasticsearch/00BFB3" height="20" alt="Elasticsearch"> Elasticsearch &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/microsoftazure/3b9eff" height="20" alt="Foundry Local"> Foundry Local
-</p>
-
-**Security & AI** — RAG · SOC / Blue Team · MITRE ATT&CK · CTI
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Foundry Local](https://img.shields.io/badge/Foundry_Local-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-6E56CF?style=flat-square)
+![SOC / Blue Team](https://img.shields.io/badge/SOC_%2F_Blue_Team-1f6feb?style=flat-square)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-BE2A2A?style=flat-square)
+![CTI](https://img.shields.io/badge/CTI-1f6feb?style=flat-square)
 
 ## Certifications
 
