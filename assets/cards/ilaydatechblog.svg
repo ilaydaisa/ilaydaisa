@@ -3,14 +3,14 @@
   <g clip-path="url(#bl)">
     <rect x="0" y="0" width="590" height="200" fill="#0a1220"/>
     <rect x="0" y="0" width="5" height="200" fill="#1f6feb"/>
-    <text x="28" y="40" fill="#4c9aff" font-size="12" font-weight="700" letter-spacing="1.2">PERSONAL TECH BLOG</text>
+    <text x="28" y="40" fill="#4c9aff" font-size="12" font-weight="700" letter-spacing="1.2">PERSONAL BLOG · ASP.NET CORE MVC</text>
     <text x="28" y="70" fill="#e8eef6" font-size="22" font-weight="700">IlaydaTechBlog</text>
-    <text x="28" y="100" fill="#90a2b9" font-size="14">Notes on what I build and learn across</text>
-    <text x="28" y="120" fill="#90a2b9" font-size="14">software and security.</text>
+    <text x="28" y="100" fill="#90a2b9" font-size="14">A personal blog with an admin panel to write,</text>
+    <text x="28" y="120" fill="#90a2b9" font-size="14">edit and delete posts.</text>
     <g font-size="12.5" font-weight="600">
-      <rect x="28" y="150" width="58" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="57" y="166" fill="#c9d6e3" text-anchor="middle">HTML</text>
-      <rect x="94" y="150" width="52" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="120" y="166" fill="#c9d6e3" text-anchor="middle">CSS</text>
-      <rect x="154" y="150" width="92" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="200" y="166" fill="#c9d6e3" text-anchor="middle">JavaScript</text>
+      <rect x="28" y="150" width="112" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="84" y="166" fill="#c9d6e3" text-anchor="middle">ASP.NET Core</text>
+      <rect x="148" y="150" width="42" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="169" y="166" fill="#c9d6e3" text-anchor="middle">C#</text>
+      <rect x="198" y="150" width="78" height="24" rx="6" fill="#0c1627" stroke="#22314a"/><text x="237" y="166" fill="#c9d6e3" text-anchor="middle">EF Core</text>
     </g>
 
     <!-- editor window: lines being typed + blinking cursor -->
