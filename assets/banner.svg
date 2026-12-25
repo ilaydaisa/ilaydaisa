@@ -1,34 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="0.6" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#0f1b22"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#7c3aed"/>
+      <stop offset="0" stop-color="#0c1726"/><stop offset="1" stop-color="#0a1320"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="300" rx="16" fill="url(#bg)" stroke="#21262d"/>
-  <rect x="0" y="0" width="6" height="300" rx="3" fill="url(#accent)"/>
-
-  <!-- decorative dot grid -->
-  <g fill="#1b2430">
-    <g>
-      <circle cx="940" cy="70" r="3"/><circle cx="980" cy="70" r="3"/><circle cx="1020" cy="70" r="3"/><circle cx="1060" cy="70" r="3"/><circle cx="1100" cy="70" r="3"/><circle cx="1140" cy="70" r="3"/>
-      <circle cx="940" cy="110" r="3"/><circle cx="980" cy="110" r="3"/><circle cx="1020" cy="110" r="3"/><circle cx="1060" cy="110" r="3"/><circle cx="1100" cy="110" r="3"/><circle cx="1140" cy="110" r="3"/>
-      <circle cx="940" cy="150" r="3"/><circle cx="980" cy="150" r="3"/><circle cx="1020" cy="150" r="3"/><circle cx="1060" cy="150" r="3"/><circle cx="1100" cy="150" r="3"/><circle cx="1140" cy="150" r="3"/>
-      <circle cx="940" cy="190" r="3"/><circle cx="980" cy="190" r="3"/><circle cx="1020" cy="190" r="3"/><circle cx="1060" cy="190" r="3"/><circle cx="1100" cy="190" r="3"/><circle cx="1140" cy="190" r="3"/>
-      <circle cx="940" cy="230" r="3"/><circle cx="980" cy="230" r="3"/><circle cx="1020" cy="230" r="3"/><circle cx="1060" cy="230" r="3"/><circle cx="1100" cy="230" r="3"/><circle cx="1140" cy="230" r="3"/>
-    </g>
+  <rect x="1" y="1" width="1198" height="218" rx="14" fill="url(#bg)" stroke="#1d2c42"/>
+  <rect x="54" y="150" width="120" height="3" rx="2" fill="#4c9aff"/>
+  <text x="52" y="108" fill="#e8eef6" font-size="46" font-weight="800" letter-spacing=".5">İlayda İsa</text>
+  <text x="54" y="138" fill="#90a2b9" font-size="18">Computer Engineering Student</text>
+  <text x="54" y="186" fill="#6c7f97" font-size="15">Software · Cybersecurity · Artificial Intelligence</text>
+  <g transform="translate(1086,62)">
+    <rect x="0" y="0" width="96" height="96" rx="20" fill="#0a1220" stroke="#22314a"/>
+    <text x="48" y="63" fill="#4c9aff" font-size="40" font-weight="800" text-anchor="middle">İİ</text>
   </g>
-  <g fill="#22d3ee">
-    <circle cx="1020" cy="110" r="3.5"/><circle cx="1100" cy="150" r="3.5"/><circle cx="980" cy="190" r="3.5"/><circle cx="1140" cy="110" r="3.5"/>
-  </g>
-
-  <text x="60" y="130" fill="#e6edf3" font-size="56" font-weight="700" letter-spacing="1">İlayda İsa</text>
-  <text x="62" y="172" fill="#22d3ee" font-size="22" font-weight="600" letter-spacing="0.5">Computer Engineering Student · AI &amp; Cybersecurity</text>
-  <text x="62" y="214" fill="#8b949e" font-size="17">Building AI-powered tools and learning the security side of software —</text>
-  <text x="62" y="240" fill="#8b949e" font-size="17">from local RAG assistants to SOC &amp; Blue Team work.</text>
 </svg>
